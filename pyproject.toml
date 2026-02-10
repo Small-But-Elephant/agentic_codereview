@@ -9,6 +9,7 @@ dependencies = [
     "fastmcp>=2.3.4",
     "gitpython>=3.1.44",
     "mcp[cli]>=1.9.0",
+    "nmagents>=0.1.1",
     "openai>=1.79.0",
     "openai-agents>=0.0.17",
     "pyyaml>=6.0.2",
